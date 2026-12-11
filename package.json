@@ -1,0 +1,38 @@
+{
+  "name": "kotodama-synth",
+  "version": "1.0.0",
+  "description": "ことばで音色をつくるシンセサイザー（Void + Solid + Workers AI）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "void prepare && tsc --noEmit",
+    "deploy": "void deploy",
+    "postinstall": "void prepare"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@void/solid": "1.14.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.0.10",
+    "vitest": "^5.1.2",
+    "void": "^1.14.0"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "hono": "^4.11.9",
+    "solid-js": "^1.9.11",
+    "zod": "^4.6.7"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=24.22"
+  }
+}
